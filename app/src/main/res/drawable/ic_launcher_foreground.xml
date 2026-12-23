@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Автобус спереди, белый на синем фоне -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Зеркала -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,40h4v9h-4z M74,40h4v9h-4z" />
+    <!-- Кузов -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,28h32a4,4 0 0 1 4,4v42a4,4 0 0 1 -4,4h-32a4,4 0 0 1 -4,-4v-42a4,4 0 0 1 4,-4z" />
+    <!-- Табло маршрута -->
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M40,31h28v4h-28z" />
+    <!-- Лобовое стекло -->
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M40,38h28a2,2 0 0 1 2,2v16a2,2 0 0 1 -2,2h-28a2,2 0 0 1 -2,-2v-16a2,2 0 0 1 2,-2z" />
+    <!-- Фары -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M39,68a3,3 0 1 0 6,0a3,3 0 1 0 -6,0z M63,68a3,3 0 1 0 6,0a3,3 0 1 0 -6,0z" />
+    <!-- Решётка -->
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M49,67h10v2h-10z" />
+    <!-- Колёса -->
+    <path
+        android:fillColor="#0D3C7A"
+        android:pathData="M37,78h8v5h-8z M63,78h8v5h-8z" />
+</vector>
